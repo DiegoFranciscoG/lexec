@@ -24,7 +24,7 @@ COPY config/runtime.exs config/
 COPY rel rel
 RUN mix release
 
-FROM debian:trixie-20261104-slim AS runner
+FROM debian:trixie-20261123-slim AS runner
 # upgrade pulls Debian security fixes released after the base image (for example zlib).
 RUN apt-get update \
  && apt-get upgrade -y --no-install-recommends \
